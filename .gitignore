@@ -1,0 +1,35 @@
+# Build
+bin/
+obj/
+artifacts/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# User files
+*.user
+*.suo
+*.rsuser
+*.sln.docstates
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+
+# Tests
+TestResult*/
+TestResults/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Others
+*.cache
+*.mdb
+*.pidb
+
